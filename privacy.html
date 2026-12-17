@@ -33,7 +33,7 @@
         <tr><th>Information</th><th>Why</th></tr>
         <tr><td>First and last name</td><td>So teammates and captains know who you are</td></tr>
         <tr><td>Email address</td><td>To sign you in, and to contact you about your account</td></tr>
-        <tr><td>Password</td><td>Stored only as a one-way hash (bcrypt); we never see or keep the password itself</td></tr>
+        <tr><td>Password</td><td>Stored only as a one-way hash; we never see or keep the password itself</td></tr>
         <tr><td>Team membership and join requests</td><td>To run teams and recruiting</td></tr>
         <tr><td>Matches you post, accept and report, and their scores</td><td>To schedule games and calculate the leaderboard</td></tr>
         <tr><td>Ratings your team gives opponents (fair play, quality, professionalism)</td><td>To build team reputation; others only ever see averages, and only after 3 or more ratings</td></tr>
@@ -65,7 +65,7 @@
         <tr><td>Google Cloud Run</td><td>Runs the Phui server</td><td>Melbourne</td></tr>
         <tr><td>MongoDB Atlas, on Amazon Web Services</td><td>Stores the database</td><td>Sydney</td></tr>
       </table>
-      <p>The app talks to the server only over encrypted connections (HTTPS). Passwords are hashed, and the server's secret keys are kept in Google Secret Manager, never in the app or our code. On your iPhone, the sign-in token is kept in the iOS Keychain, which iOS encrypts.</p>
+      <p>The app talks to the server only over encrypted connections (HTTPS). Passwords are stored only as a one-way hash, never as the password itself, and only Phui can access the server and the database. On your iPhone, your sign-in is kept in the phone's own encrypted storage.</p>
       <p>No system is perfectly secure. If a breach ever put your information at risk of serious harm, we would tell you promptly, along with what we're doing about it.</p>
 
       <h2>Deleting your account</h2>
